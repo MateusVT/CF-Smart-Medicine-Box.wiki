@@ -18,6 +18,9 @@ Espera-se que as instruções descritas neste documento possibilitem que outras 
 
 <img src="http://lghttp.57222.nexcesscdn.net/803B362/magento/media/catalog/product/cache/1/image/650x/040ec09b1e35df139433887a97daa66f/a/r/arduino_mega_2560_-_compat_vel_cabo.jpg"  width="300" height="300">
 
+O Arduino Mega 2560 é uma placa de microcontrolador baseada no ATmega2560. Ele possui 54 pinos de entradas/saídas digitais, 16 entradas analógicas,4 UARTs (portas seriais de hardware), um oscilador de cristal de 16 MHz, uma conexão USB, uma entrada de alimentação, uma conexão ICSP e um botão de reset. O código fonte do nosso projeto é carregado neste microcontrolador que age como "cérebro" do nosso projeto, gerenciando os sensores e atuadores conectados a ele de forma a gerenciar as entradas e saídas da interação com o usuário.
+
+
 1x Protoboard 830 furos;
 
 <img src="https://http2.mlstatic.com/protoboard-830-furos-D_NQ_NP_19150-MLB20166551113_092014-O.jpg"  width="300" height="300">
