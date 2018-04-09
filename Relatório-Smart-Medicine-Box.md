@@ -55,11 +55,13 @@ Um relógio de tempo real (RTC ) é um relógio de computador que mantém o cont
 
 <img src="https://www.roboshop.com.tr/image/cache/catalog/Urunler/Komponent/LED/5mm/yesil-led-800x800.jpg"  width="300" height="300">
 
-O diodo emissor de luz, também conhecido pela sigla em inglês LED (Light Emitting Diode), é usado para a emissão de luz em locais e instrumentos onde se torna mais conveniente a sua utilização no lugar de uma lâmpada. Especialmente utilizado em produtos de microeletrônica como sinalizador de avisos. Seu consumo de energia é significativamente menor do que alternativadas de iluminação similares. Neste projeto os leds verdes são utilizados para indicar o compartimento onde encontra-se a medicação ....... 
+O diodo emissor de luz, também conhecido pela sigla em inglês LED (Light Emitting Diode), é usado para a emissão de luz em locais e instrumentos onde se torna mais conveniente a sua utilização no lugar de uma lâmpada. Especialmente utilizado em produtos de microeletrônica como sinalizador de avisos. Seu consumo de energia é significativamente menor do que alternativadas de iluminação similares. Neste projeto os leds verdes encontram-se dispostos sob os compartimentos da caixa e são utilizados para indicar o compartimento da medicação correta. 
 
 14x Resistores (300Ω);
 
 <img src="http://ses-store.com/admin/productimages/Resistor%20300%20Ohm%20%200.25W/300OHM.jpg"  width="300" height="300">
+
+Resistor é um componente elétrico muito utilizado em eletrônica, ora com a finalidade de transformar energia elétrica em energia térmica por meio do efeito joule, ora com a finalidade de limitar a corrente elétrica em um circuito. Os resistores deste projeto foram utilizados para evitar que os leds e botões fossem danificados devido a alta carga elétrica, a resistência provida por esses componentes reduz essa carga previnindo que esses componentes queimem.
 
 2x Resistores (10KΩ);
 
@@ -69,6 +71,7 @@ Jumpers;
 
 <img src="http://www.persystence.com.br/wp-content/uploads/2015/12/VUPN7079.jpg"  width="300" height="300">
 
+Jumper é um pequeno condutor utilizado para conectar dois pontos de um circuito eletrônico. São geralmente utilizados para configurar placas de circuitos, como placas-mãe de computadores. Foram utilizados em nosso sistema tanto para conduzir energia para os componentes quanto para receber e enviar comandos para os mesmos.
  
 ## Arquitetura do Circuito
 <img src="https://i.imgur.com/0JlV188.png"  width="900" height="350">
