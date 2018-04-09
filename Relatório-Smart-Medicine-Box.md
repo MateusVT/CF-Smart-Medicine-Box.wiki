@@ -16,7 +16,7 @@ Espera-se que as instruções descritas neste documento possibilitem que outras 
 
 ### 1x Arduíno Mega 2560 + Cabo USB;
 
-<img src="http://lghttp.57222.nexcesscdn.net/803B362/magento/media/catalog/product/cache/1/image/650x/040ec09b1e35df139433887a97daa66f/a/r/arduino_mega_2560_-_compat_vel_cabo.jpg" align="middle" width="300" height="300">
+<img src="http://lghttp.57222.nexcesscdn.net/803B362/magento/media/catalog/product/cache/1/image/650x/040ec09b1e35df139433887a97daa66f/a/r/arduino_mega_2560_-_compat_vel_cabo.jpg" width="300" height="300">
 
 <p align="justify">
 O Arduino Mega 2560 é uma placa de microcontrolador baseada no ATmega2560. Ele possui 54 pinos de entradas/saídas digitais, 16 entradas analógicas,4 UARTs (portas seriais de hardware), um oscilador de cristal de 16 MHz, uma conexão USB, uma entrada de alimentação, uma conexão ICSP e um botão de reset. O código fonte do nosso projeto é carregado neste microcontrolador que age como "cérebro" do nosso projeto, gerenciando as entradas e saídas dos componentes, sensores e atuadores conectados a ele de forma prover a interação com o usuário .
