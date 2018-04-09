@@ -61,59 +61,60 @@ Jumpers;
 
 ### Função Gerenciadora dos Leds
 
-`void acendeLED(int dia, int hora) {`
-  `switch (dia)`
-  `{`
-    `case 1:`
-      `if (hora < 12) {`
-        `digitalWrite(ledM7, HIGH);`
-      `} else if (hora > 11) {`
-        `digitalWrite(ledN7, HIGH);`
-      `}`
-      `break;`
-    `case 2:`
-      `if (hora < 12) {`
-        `digitalWrite(ledM1, HIGH);`
-      `} else if (hora > 11) {`
-        `digitalWrite(ledN1, HIGH);`
-      `}`
-      `break;`
-    `case 3:`
-      `if (hora < 12) {`
-        `digitalWrite(ledM2, HIGH);`
-      `} else if (hora > 11) {`
-        `digitalWrite(ledN2, HIGH);`
-      `}`
-      `break;`
-    `case 4:`
-      `if (hora < 12) {`
-        `digitalWrite(ledM3, HIGH);`
-      `} else if (hora > 11) {`
-        `digitalWrite(ledN3, HIGH);`
-      `}`
-      `break;`
-    `case 5:`
-      `if (hora < 12) {`
-        `digitalWrite(ledM4, HIGH);`
-      `} else if (hora > 11) {`
-        `digitalWrite(ledN4, HIGH);`
-      `}`
-      `break;`
-    `case 6:`
-      `if (hora < 12) {`
-        `digitalWrite(ledM5, HIGH);`
-      `} else if (hora > 11) {`
-        `digitalWrite(ledN5, HIGH);`
-      `}`
-      `break;`
-    `case 7:`
-      `if (hora < 12) {`
-        `digitalWrite(ledM6, HIGH);`
-      `} else if (hora > 11) {`
-        `digitalWrite(ledN6, HIGH);`
-      `}`
-      `break;`
-  `}`
-`}`
+`void acendeLED(int dia, int hora) {
+  switch (dia)
+  {
+    case 1:
+      if (hora < 12) {
+        digitalWrite(ledM7, HIGH);
+      } else if (hora > 11) {
+        digitalWrite(ledN7, HIGH);
+      }
+      break;
+    case 2:
+      if (hora < 12) {
+        digitalWrite(ledM1, HIGH);
+      } else if (hora > 11) {
+        digitalWrite(ledN1, HIGH);
+      }
+      break;
+    case 3:
+      if (hora < 12) {
+        digitalWrite(ledM2, HIGH);
+      } else if (hora > 11) {
+        digitalWrite(ledN2, HIGH);
+      }
+      break;
+    case 4:
+      if (hora < 12) {
+        digitalWrite(ledM3, HIGH);
+      } else if (hora > 11) {
+        digitalWrite(ledN3, HIGH);
+      }
+      break;
+    case 5:
+      if (hora < 12) {
+        digitalWrite(ledM4, HIGH);
+      } else if (hora > 11) {
+        digitalWrite(ledN4, HIGH);
+      }
+      break;
+    case 6:
+      if (hora < 12) {
+        digitalWrite(ledM5, HIGH);
+      } else if (hora > 11) {
+        digitalWrite(ledN5, HIGH);
+      }
+      break;
+    case 7:
+      if (hora < 12) {
+        digitalWrite(ledM6, HIGH);
+      } else if (hora > 11) {
+        digitalWrite(ledN6, HIGH);
+      }
+      break;
+  }
+}
+`
 
 ## Implementações Futuras
