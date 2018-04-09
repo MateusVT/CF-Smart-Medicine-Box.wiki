@@ -61,7 +61,7 @@ Jumpers;
 
 ### Função Gerenciadora dos Leds
 
-```ruby
+```C
 void acendeLED(int dia, int hora) {
   switch (dia)
   {
