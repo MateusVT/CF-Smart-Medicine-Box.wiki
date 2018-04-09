@@ -9,6 +9,7 @@ O projeto "Smart Medicine Box" relatado neste documento foi desenvolvido como fo
 ## Componentes Físicos
 
 1x Arduíno Mega 2560 + Cabo USB;
+
 <img src="http://lghttp.57222.nexcesscdn.net/803B362/magento/media/catalog/product/cache/1/image/650x/040ec09b1e35df139433887a97daa66f/a/r/arduino_mega_2560_-_compat_vel_cabo.jpg"  width="300" height="300">
 
 1x Protoboard 83 pinos;
