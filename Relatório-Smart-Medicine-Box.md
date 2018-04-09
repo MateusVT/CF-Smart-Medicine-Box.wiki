@@ -4,8 +4,8 @@ O projeto "Smart Medicine Box" relatado neste documento foi desenvolvido como fo
 
 ## Ambiente de Desenvolvimento
 * Linguagem de Programação C (Arduino);
-* [Arduino IDE](https://www.arduino.cc/en/main/software);
-* [Autodesk Circuits](circuits.io/);
+* [Arduino IDE](https://www.arduino.cc/en/main/software)
+* [Autodesk Circuits](circuits.io/)
 
 
 
