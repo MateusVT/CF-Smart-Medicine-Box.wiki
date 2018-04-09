@@ -70,17 +70,15 @@ Um relógio de tempo real (RTC ) é um relógio de computador que mantém o cont
 O diodo emissor de luz, também conhecido pela sigla em inglês LED (Light Emitting Diode), é usado para a emissão de luz em locais e instrumentos onde se torna mais conveniente a sua utilização no lugar de uma lâmpada. Especialmente utilizado em produtos de microeletrônica como sinalizador de avisos. Seu consumo de energia é significativamente menor do que alternativadas de iluminação similares. Neste projeto os leds verdes encontram-se dispostos sob os compartimentos da caixa e são utilizados para indicar o compartimento da medicação correta. 
 </p>
 
-### 14x Resistores (300Ω);
+### 14x Resistores (300Ω) e 2x Resistores (10KΩ);
 
 <img src="http://ses-store.com/admin/productimages/Resistor%20300%20Ohm%20%200.25W/300OHM.jpg"  width="300" height="300">
+<img src="https://cdn.shopify.com/s/files/1/1490/5112/products/02711126_00_eca1f399-7195-4948-bae9-e7212907833d_grande.jpg?v=1478045084"  width="300" height="300">
 
 <p align="justify">
 Resistor é um componente elétrico muito utilizado em eletrônica, ora com a finalidade de transformar energia elétrica em energia térmica por meio do efeito joule, ora com a finalidade de limitar a corrente elétrica em um circuito. Os resistores deste projeto foram utilizados para evitar que os leds e botões fossem danificados devido a alta carga elétrica, a resistência provida por esses componentes reduz essa carga previnindo que esses componentes queimem.
 </p>
 
-### 2x Resistores (10KΩ);
-
-<img src="https://cdn.shopify.com/s/files/1/1490/5112/products/02711126_00_eca1f399-7195-4948-bae9-e7212907833d_grande.jpg?v=1478045084"  width="300" height="300">
 
 ### Jumpers;
 
