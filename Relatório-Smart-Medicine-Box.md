@@ -45,15 +45,17 @@ Um botão tátil é ideal para testes em protoboards e é utilizado principalmen
 
 Buzzer é um componente de geração de ruídos sonoros a partir da excitação elétrica de componentes eletromecânicos ou piezoelétricos. As principais aplicações dos buzzers são em alarmes, relógios despertadores, computadores, campainhas, brinquedos e sistemas automatizados. Quando utilizados em sistemas programados, o buzzer é capaz de gerar melodias a partir da alteração de sua frequência de trabalho. Em nosso sistema o buzzer é utilizado como forma de emitir um alerta referente ao horário correto do idoso medicar-se.
 
-
-
 1x RTC 1302; 
 
 <img src="http://img.dxcdn.com/productimages/sku_417961_1.jpg"  width="300" height="300">
 
+Um relógio de tempo real (RTC ) é um relógio de computador que mantém o controle do tempo presente. Embora o termo freqüentemente refira-se a dispositivos em computadores pessoais, servidores e sistemas embarcados, os RTCs estão presentes na quase totalidade dos dispositivos eletrônicos que precisam manter um controle preciso do tempo. RTCs frequentemente possuem uma fonte de energia alternativa, de forma que podem continuar a contagem do tempo enquanto a fonte de energia principal está desligada ou indisponível. Este componente é essencial para que o nosso sistema mantenha-se sincronizado com o horário em tempo real, sem ele seria inviável implementar o agendamento dos alertas. 
+
 14x Led Verde;
 
 <img src="https://www.roboshop.com.tr/image/cache/catalog/Urunler/Komponent/LED/5mm/yesil-led-800x800.jpg"  width="300" height="300">
+
+O diodo emissor de luz, também conhecido pela sigla em inglês LED (Light Emitting Diode), é usado para a emissão de luz em locais e instrumentos onde se torna mais conveniente a sua utilização no lugar de uma lâmpada. Especialmente utilizado em produtos de microeletrônica como sinalizador de avisos. Seu consumo de energia é significativamente menor do que alternativadas de iluminação similares. Neste projeto os leds verdes são utilizados para indicar o compartimento onde encontra-se a medicação ....... 
 
 14x Resistores (300Ω);
 
