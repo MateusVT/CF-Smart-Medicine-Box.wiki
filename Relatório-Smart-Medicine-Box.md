@@ -12,23 +12,39 @@ O projeto "Smart Medicine Box" relatado neste documento foi desenvolvido como fo
 
 <img src="http://lghttp.57222.nexcesscdn.net/803B362/magento/media/catalog/product/cache/1/image/650x/040ec09b1e35df139433887a97daa66f/a/r/arduino_mega_2560_-_compat_vel_cabo.jpg"  width="300" height="300">
 
-1x Protoboard 83 pinos;
+1x Protoboard 830 furos;
+
+<img src="https://http2.mlstatic.com/protoboard-830-furos-D_NQ_NP_19150-MLB20166551113_092014-O.jpg"  width="300" height="300">
 
 1x Caixa de Remédios;
 
+<img src=""  width="300" height="300">
+
 2x Botões Táteis;
+<img src="https://http2.mlstatic.com/D_Q_NP_650233-MLB26273588364_112017-Q.jpg"  width="300" height="300">
 
 1x Buzzer (5V);
 
+<img src="http://lghttp.57222.nexcesscdn.net/803B362/magento/media/catalog/product/cache/1/image/650x/040ec09b1e35df139433887a97daa66f/b/u/buzzer_5v.jpg"  width="300" height="300">
+
 1x RTC 1302; 
+
+<img src="http://img.dxcdn.com/productimages/sku_417961_1.jpg"  width="300" height="300">
 
 14x Led Verde;
 
+<img src="https://www.roboshop.com.tr/image/cache/catalog/Urunler/Komponent/LED/5mm/yesil-led-800x800.jpg"  width="300" height="300">
+
 14x Resistores (300Ω);
+
+<img src="http://ses-store.com/admin/productimages/Resistor%20300%20Ohm%20%200.25W/300OHM.jpg"  width="300" height="300">
 
 2x Resistores (10KΩ);
 
+<img src="https://cdn.shopify.com/s/files/1/1490/5112/products/02711126_00_eca1f399-7195-4948-bae9-e7212907833d_grande.jpg?v=1478045084"  width="300" height="300">
+
 Jumpers;
 
+<img src="http://www.persystence.com.br/wp-content/uploads/2015/12/VUPN7079.jpg"  width="300" height="300">
 
 
