@@ -61,7 +61,8 @@ Jumpers;
 
 ### Função Gerenciadora dos Leds
 
-`void acendeLED(int dia, int hora) {
+```ruby
+void acendeLED(int dia, int hora) {
   switch (dia)
   {
     case 1:
@@ -115,6 +116,7 @@ Jumpers;
       break;
   }
 }
-`
+```
+
 
 ## Implementações Futuras
