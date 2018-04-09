@@ -18,50 +18,65 @@ Espera-se que as instruções descritas neste documento possibilitem que outras 
 
 <img src="http://lghttp.57222.nexcesscdn.net/803B362/magento/media/catalog/product/cache/1/image/650x/040ec09b1e35df139433887a97daa66f/a/r/arduino_mega_2560_-_compat_vel_cabo.jpg"  width="300" height="300">
 
+<p align="justify">
 O Arduino Mega 2560 é uma placa de microcontrolador baseada no ATmega2560. Ele possui 54 pinos de entradas/saídas digitais, 16 entradas analógicas,4 UARTs (portas seriais de hardware), um oscilador de cristal de 16 MHz, uma conexão USB, uma entrada de alimentação, uma conexão ICSP e um botão de reset. O código fonte do nosso projeto é carregado neste microcontrolador que age como "cérebro" do nosso projeto, gerenciando as entradas e saídas dos componentes, sensores e atuadores conectados a ele de forma prover a interação com o usuário .
-
+</p>
 
 ### 1x Protoboard 830 furos;
 
 <img src="https://http2.mlstatic.com/protoboard-830-furos-D_NQ_NP_19150-MLB20166551113_092014-O.jpg"  width="300" height="300">
 
+<p align="justify">
 A protoboard é uma placa com furos e conexões condutoras para montagem de circuitos elétricos experimentais. A grande vantagem da protoboard na montagem de circuitos eletrônicos é a facilidade de inserção de componentes, uma vez que não necessita soldagem tornando desncessário o uso de placas de cobre na fase inicial do projeto. Utilizamos a protoboard para montar o circuito e conectar os componentes do projeto ao arduíno. 
+</p>
 
 ### 1x Caixa de Remédios;
 
 <img src="http://www.lojadoavo.com.br/Assets/Produtos/SuperZoom/porta%20comprimido%20dia%20%20e%20noite%20sanremo_635966732998487556.jpg"  width="300" height="300">
 
+<p align="justify">
 Uma caixa de remédio feita de plástico com abertura vertical e 14 compartimentos internos que representam os dias da semana e o turno do dia. Foram feitos furos na caixa para que os leds pudessem ser inseridos e a mesma foi anexada a estrutura da protoboard.
+</p>
 
 ### 2x Botões Táteis;
 
 <img src="https://http2.mlstatic.com/D_Q_NP_650233-MLB26273588364_112017-Q.jpg"  width="300" height="300">
 
+<p align="justify">
 Um botão tátil é ideal para testes em protoboards e é utilizado principalmente para enviar comando para entradas digitais de microcontroladores. Este projeto conta com dois botões tatéis utilizados para possibilitar que o usuário visualize sua agenda de medicação e interrompa o alerta sonoro.
+</p>
 
 ### 1x Buzzer (5V);
 
 <img src="http://lghttp.57222.nexcesscdn.net/803B362/magento/media/catalog/product/cache/1/image/650x/040ec09b1e35df139433887a97daa66f/b/u/buzzer_5v.jpg"  width="300" height="300">
 
+<p align="justify">
 Buzzer é um componente de geração de ruídos sonoros a partir da excitação elétrica de componentes eletromecânicos ou piezoelétricos. As principais aplicações dos buzzers são em alarmes, relógios despertadores, computadores, campainhas, brinquedos e sistemas automatizados. Quando utilizados em sistemas programados, o buzzer é capaz de gerar melodias a partir da alteração de sua frequência de trabalho. Em nosso sistema o buzzer é utilizado como forma de emitir um alerta referente ao horário correto do idoso medicar-se.
+</p>
 
 ### 1x RTC 1302; 
 
 <img src="http://img.dxcdn.com/productimages/sku_417961_1.jpg"  width="300" height="300">
 
+<p align="justify">
 Um relógio de tempo real (RTC ) é um relógio de computador que mantém o controle do tempo presente. Embora o termo freqüentemente refira-se a dispositivos em computadores pessoais, servidores e sistemas embarcados, os RTCs estão presentes na quase totalidade dos dispositivos eletrônicos que precisam manter um controle preciso do tempo. RTCs frequentemente possuem uma fonte de energia alternativa, de forma que podem continuar a contagem do tempo enquanto a fonte de energia principal está desligada ou indisponível. Este componente é essencial para que o nosso sistema mantenha-se sincronizado com o horário em tempo real, sem ele seria inviável implementar o agendamento dos alertas. 
+</p>
 
 ### 14x Led Verde;
 
 <img src="https://www.roboshop.com.tr/image/cache/catalog/Urunler/Komponent/LED/5mm/yesil-led-800x800.jpg"  width="300" height="300">
 
+<p align="justify">
 O diodo emissor de luz, também conhecido pela sigla em inglês LED (Light Emitting Diode), é usado para a emissão de luz em locais e instrumentos onde se torna mais conveniente a sua utilização no lugar de uma lâmpada. Especialmente utilizado em produtos de microeletrônica como sinalizador de avisos. Seu consumo de energia é significativamente menor do que alternativadas de iluminação similares. Neste projeto os leds verdes encontram-se dispostos sob os compartimentos da caixa e são utilizados para indicar o compartimento da medicação correta. 
+</p>
 
 ### 14x Resistores (300Ω);
 
 <img src="http://ses-store.com/admin/productimages/Resistor%20300%20Ohm%20%200.25W/300OHM.jpg"  width="300" height="300">
 
+<p align="justify">
 Resistor é um componente elétrico muito utilizado em eletrônica, ora com a finalidade de transformar energia elétrica em energia térmica por meio do efeito joule, ora com a finalidade de limitar a corrente elétrica em um circuito. Os resistores deste projeto foram utilizados para evitar que os leds e botões fossem danificados devido a alta carga elétrica, a resistência provida por esses componentes reduz essa carga previnindo que esses componentes queimem.
+</p>
 
 ### 2x Resistores (10KΩ);
 
@@ -71,7 +86,9 @@ Resistor é um componente elétrico muito utilizado em eletrônica, ora com a fi
 
 <img src="http://www.persystence.com.br/wp-content/uploads/2015/12/VUPN7079.jpg"  width="300" height="300">
 
+<p align="justify">
 Jumper é um pequeno condutor utilizado para conectar dois pontos de um circuito eletrônico. São geralmente utilizados para configurar placas de circuitos, como placas-mãe de computadores. Foram utilizados em nosso sistema tanto para conduzir energia para os componentes quanto para receber e enviar comandos para os mesmos.
+</p>
  
 ## Arquitetura do Circuito
 <img src="https://i.imgur.com/0JlV188.png"  width="900" height="350">
