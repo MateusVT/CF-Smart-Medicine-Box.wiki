@@ -53,7 +53,7 @@ Jumpers;
 
  
 ## Arquitetura do Circuito
-<img src="https://i.imgur.com/0JlV188.png"  width="700" height="300">
+<img src="https://i.imgur.com/0JlV188.png"  width="900" height="350">
 
 ## Código
 ## Implementações Futuras
