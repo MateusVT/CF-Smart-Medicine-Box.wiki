@@ -377,9 +377,10 @@ void acendeLED(int dia, int hora) {
 
 
 ## Protótipo #1
+Em anexo a seguir são apresentados imagens reais da primeira versão desse projeto.
 
-<img src="https://imgur.com/JFXHqRa.jpg"  >
+<img src="https://imgur.com/JFXHqRa.jpg">
 
-<img src="https://imgur.com/kRgb1lg.jpg"  >
+<img src="https://imgur.com/kRgb1lg.jpg">
 
 ## Implementações Futuras
