@@ -94,6 +94,11 @@ Jumper é um pequeno condutor utilizado para conectar dois pontos de um circuito
 
 <img src="https://imgur.com/xETw6gs.jpg"  width="900" height="350">
 
+<p align="justify">
+A arquitetura do projeto é separada entre os 14 LEDs, os 2 botões, o RTC e o buzzer.
+Os LEDs foram divididos em dois grupos, os LEDs que acendem após 12h (ledM) e os LEDs que acendem antes das 12h (ledN), distribuídos entre os pinos 14 à 20 para os ledM e 9 à 13 mais os pinos 4 e 5 par os ledN. Os botões fora conectados nos pinos 2 e 36. A entrada de 5V do buzzer foi conectada no pino 3. O RTC utiliza os pinos 6, 7 e 8 para o seu clock, data e reset, respectivamente. Para cada LED temos um resistor de 300Ω ligado em sua perna de aterramento. Os botões foram ligados em pull-up com resistores de 10KΩ. O RTC foi conectado na alimentação 5V e aterrado. O buzzer também foi aterrado.
+</p>
+
 ## Código
 ```C
 struct alarme
