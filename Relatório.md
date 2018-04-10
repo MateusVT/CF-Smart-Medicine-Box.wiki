@@ -475,3 +475,9 @@ Em anexo a seguir são apresentadas imagens reais da primeira versão desse proj
 <img src="https://imgur.com/kRgb1lg.jpg">
 
 ## Implementações Futuras
+
+- LED's RGB para novos tipos de aviso ou informação;
+- Caixa maior e com mais compartimentos;
+- Aplicação mobile para cadastro das medicações e horários;
+
+
