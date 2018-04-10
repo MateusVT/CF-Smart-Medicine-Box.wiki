@@ -89,6 +89,9 @@ Jumper é um pequeno condutor utilizado para conectar dois pontos de um circuito
 </p>
  
 ## Arquitetura do Circuito
+
+[SMR Circuits](https://circuits.io/circuits/5868294-caixa-de-remedio)
+
 <img src="https://i.imgur.com/0JlV188.png"  width="900" height="350">
 
 ## Código
