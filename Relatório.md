@@ -378,8 +378,8 @@ void acendeLED(int dia, int hora) {
 
 ## Protótipo #1
 
-<img src="https://imgur.com/JFXHqRa.jpg"  width="960" height="720">
+<img src="https://imgur.com/JFXHqRa.jpg"  >
 
-<img src="https://imgur.com/kRgb1lg.jpg"  width="960" height="720">
+<img src="https://imgur.com/kRgb1lg.jpg"  >
 
 ## Implementações Futuras
