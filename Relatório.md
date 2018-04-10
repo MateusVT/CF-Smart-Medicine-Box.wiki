@@ -490,5 +490,6 @@ Em anexo a seguir são apresentadas imagens reais da primeira versão desse proj
 - Aplicação mobile para cadastro e gerenciamento das medicações e horários;
 - Módulo bluetooth para sincronizar a aplicação com o arduíno;
 - Display LCD apresentando informações referentes ao agendamento da medicação e horário atual;
+- Aperfeiçoamento da cobertura de horário dos alertas;
 
 
