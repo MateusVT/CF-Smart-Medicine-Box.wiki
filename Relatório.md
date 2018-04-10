@@ -477,7 +477,7 @@ Em anexo a seguir são apresentadas imagens reais da primeira versão desse proj
 ## Dificuldades
 
 - Organização da disposição dos fios e componentes na protoboard;
-- Utilização da biblioteca (ArduinoRTClibary) para o uso do RTC;
+- Utilização da biblioteca (ArduinoRTClibrary.h) para o uso do RTC;
 - Recepção de dados por meio do terminal realiza a leitura em binário;
 - Problemas com o arduíno mega;
 
