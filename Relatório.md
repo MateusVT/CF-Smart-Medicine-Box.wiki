@@ -95,8 +95,267 @@ Jumper é um pequeno condutor utilizado para conectar dois pontos de um circuito
 <img src="https://i.imgur.com/0JlV188.png"  width="900" height="350">
 
 ## Código
+```C
+#include <virtuabotixRTC.h>
 
+// Determina os pinos ligados ao modulo
+// myRTC(clock, data, rst)
+virtuabotixRTC myRTC(6, 7, 8);
 
+//LEDs de manha
+int ledM1 = 14; //seg
+int ledM2 = 15; //ter
+int ledM3 = 16; //qua
+int ledM4 = 17; //qui
+int ledM5 = 18; //sex
+int ledM6 = 19; //sab
+int ledM7 = 20; //dom
+
+//LEDs de noite
+int ledN1 = 13; //seg
+int ledN2 = 12; //ter
+int ledN3 = 11; //qua
+int ledN4 = 10;  //qui
+int ledN5 = 9;  //sex
+int ledN6 = 5;  //sab
+int ledN7 = 4; //dom
+
+//buzzer
+int buzzer = 3;
+
+//botoes
+int button1 = 36;
+int button2 = 2;
+
+//flags auxiliares
+int flagA = 0;
+int auxD = 0;
+
+//variaveis para armazenar o estado dos botoes
+int bState1 = 0;
+int bState2 = 0;
+```
+```C
+struct alarme
+{
+  int diaS;
+  int hora;
+  int minuto;
+};
+typedef struct alarme Alarme;
+```
+
+```C
+ void setup()
+{
+  Serial.begin(9600);
+  // Informacoes iniciais de data e hora
+  // Apos setar as informacoes, comente a linha abaixo
+  // (segundos, minutos, hora, dia da semana, dia do mes, mes, ano)
+  //myRTC.setDS1302Time(30, 38, 15, 7, 7, 4, 2018);
+
+  //configurando os pinos dos LEDs
+  pinMode(ledM1, OUTPUT);
+  pinMode(ledM2, OUTPUT);
+  pinMode(ledM3, OUTPUT);
+  pinMode(ledM4, OUTPUT);
+  pinMode(ledM5, OUTPUT);
+  pinMode(ledM6, OUTPUT);
+  pinMode(ledM7, OUTPUT);
+  pinMode(ledN1, OUTPUT);
+  pinMode(ledN2, OUTPUT);
+  pinMode(ledN3, OUTPUT);
+  pinMode(ledN4, OUTPUT);
+  pinMode(ledN5, OUTPUT);
+  pinMode(ledN6, OUTPUT);
+  pinMode(ledN7, OUTPUT);
+
+  //configurando os pinos dos botoes
+  pinMode(button1, INPUT);
+  pinMode(button2, INPUT);
+
+  //configurando o pino do buzzer
+  pinMode(buzzer, OUTPUT);
+}
+```
+```C
+void loop()
+{
+  // Le as informacoes do RTC
+  myRTC.updateTime();
+
+  // Imprime as informacoes no serial monitor
+  Serial.print("Data : ");
+  // Chama a funcao que imprime o dia da semana
+  imprime_dia_da_semana(myRTC.dayofweek);
+  Serial.print(", ");
+  Serial.print(myRTC.dayofmonth);
+  Serial.print("/");
+  Serial.print(myRTC.month);
+  Serial.print("/");
+  Serial.print(myRTC.year);
+  Serial.print("  ");
+  Serial.print("Hora : ");
+  // Adiciona um 0 caso o valor da hora seja <10
+  if (myRTC.hours < 10)
+  {
+    Serial.print("0");
+  }
+  Serial.print(myRTC.hours);
+  Serial.print(":");
+  // Adiciona um 0 caso o valor dos minutos seja <10
+  if (myRTC.minutes < 10)
+  {
+    Serial.print("0");
+  }
+  Serial.print(myRTC.minutes);
+  Serial.print(":");
+  // Adiciona um 0 caso o valor dos segundos seja <10
+  if (myRTC.seconds < 10)
+  {
+    Serial.print("0");
+  }
+  Serial.println(myRTC.seconds);
+
+  delay(1000);
+
+  //desliga todos os LEDs
+  digitalWrite(ledM1, LOW);
+  digitalWrite(ledM2, LOW);
+  digitalWrite(ledM3, LOW);
+  digitalWrite(ledM4, LOW);
+  digitalWrite(ledM5, LOW);
+  digitalWrite(ledM6, LOW);
+  digitalWrite(ledM7, LOW);
+  digitalWrite(ledN1, LOW);
+  digitalWrite(ledN2, LOW);
+  digitalWrite(ledN3, LOW);
+  digitalWrite(ledN4, LOW);
+  digitalWrite(ledN5, LOW);
+  digitalWrite(ledN6, LOW);
+  digitalWrite(ledN7, LOW);
+
+  //Vetores dos alarmes
+  Alarme m[7];
+  Alarme n[7];
+
+  //alarme domingo de manha
+  m[0].diaS = 1;
+  m[0].hora = 10;
+  m[0].minuto = 30;
+
+  //alarme domingo de noite
+  n[0].diaS = 1;
+  n[0].hora = 23;
+  n[0].minuto = 13;
+
+  //alarme segunda de manha
+  m[1].diaS = 2;
+  m[1].hora = 10;
+  m[1].minuto = 50;
+
+  //alarme segunda de noite
+  n[1].diaS = 2;
+  n[1].hora = 22;
+  n[1].minuto = 59;
+
+  //alarme terca de manha
+  m[2].diaS = 3;
+  m[2].hora = 10;
+  m[2].minuto = 30;
+
+  //alarme terca de noite
+  n[2].diaS = 3;
+  n[2].hora = 19;
+  n[2].minuto = 30;
+
+  //alarme quarta de manha
+  m[3].diaS = 4;
+  m[3].hora = 10;
+  m[3].minuto = 30;
+
+  //alarme quarta de noite
+  n[3].diaS = 4;
+  n[3].hora = 19;
+  n[3].minuto = 30;
+
+  //alarme quinta de manha
+  m[4].diaS = 5;
+  m[4].hora = 10;
+  m[4].minuto = 30;
+
+  //alarme quinta de noite
+  n[4].diaS = 5;
+  n[4].hora = 19;
+  n[4].minuto = 30;
+
+  //alarme sexta de manha
+  m[5].diaS = 6;
+  m[5].hora = 10;
+  m[5].minuto = 30;
+
+  //alarme sexta de noite
+  n[5].diaS = 6;
+  n[5].hora = 19;
+  n[5].minuto = 30;
+
+  //alarme sabado de manha
+  m[6].diaS = 7;
+  m[6].hora = 10;
+  m[6].minuto = 30;
+
+  //alarme sabado de noite
+  n[6].diaS = 7;
+  n[6].hora = 19;
+  n[6].minuto = 30;
+
+  //variavel auxiliar para controle dos vetores
+  auxD = myRTC.dayofweek - 1;
+  if (auxD < 0) {
+    auxD = 6;
+  }
+
+  //verifica se algum alarme deve ser acionado
+  if (myRTC.hours > 12) {
+    if ((myRTC.dayofweek == n[auxD].diaS) && (myRTC.hours == n[auxD].hora) && (myRTC.minutes == n[auxD].minuto) && (myRTC.seconds <= 5)) {
+      flagA = 1; //flag indicando que um alarme deve ser acionado
+    }
+  } else {
+    if ((myRTC.dayofweek == m[auxD].diaS) && (myRTC.hours == m[auxD].hora) && (myRTC.minutes == m[auxD].minuto) && (myRTC.seconds <= 5)) {
+      flagA = 1;
+    }
+  }
+```
+
+```C
+void imprime_dia_da_semana(int dia)
+{
+  switch (dia)
+  {
+    case 1:
+      Serial.print("Domingo");
+      break;
+    case 2:
+      Serial.print("Segunda");
+      break;
+    case 3:
+      Serial.print("Terca");
+      break;
+    case 4:
+      Serial.print("Quarta");
+      break;
+    case 5:
+      Serial.print("Quinta");
+      break;
+    case 6:
+      Serial.print("Sexta");
+      break;
+    case 7:
+      Serial.print("Sabado");
+      break;
+  }
+}
+```
 
 ### Função Gerenciadora dos Leds
 
@@ -154,7 +413,6 @@ void acendeLED(int dia, int hora) {
       }
       break;
   }
-}
 ```
 
 
