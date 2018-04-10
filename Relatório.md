@@ -474,6 +474,12 @@ Em anexo a seguir são apresentadas imagens reais da primeira versão desse proj
 
 <img src="https://imgur.com/kRgb1lg.jpg">
 
+## Dificuldades
+
+Organização da disposição dos fios e componentes na protoboard;
+Problemas com o arduíno mega;
+
+
 ## Implementações Futuras
 
 - LED's RGB para novos tipos de aviso ou informação;
