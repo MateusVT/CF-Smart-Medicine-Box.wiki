@@ -291,6 +291,92 @@ void loop()
     }
   }
 ```
+### Condicionais para mostrar último remédio tomado
+
+```C
+ //le o estado do botao 1 
+  bState2 = digitalRead(button2);
+
+  //se o botao 1 for pressionado acende o LED do ultimo remedio tomado
+  if (bState1 == HIGH) {
+    if (myRTC.hours > 12) {
+      if (n[auxD].hora < myRTC.hours) {
+        acendeLED(n[auxD].diaS, n[auxD].hora);
+      } else if (n[auxD].hora == myRTC.hours) {
+        if (n[auxD].minuto < myRTC.minutes) {
+          acendeLED(n[auxD].diaS, n[auxD].hora);
+        } else if (n[auxD].minuto >= myRTC.minutes) {
+          acendeLED(m[auxD].diaS, m[auxD].hora);
+        }
+      } else if (n[auxD].hora > myRTC.hours) {
+        acendeLED(m[auxD].diaS, m[auxD].hora);
+      }
+    } else {
+      if (m[auxD].hora < myRTC.hours) {
+        acendeLED(m[auxD].diaS, m[auxD].hora);
+      } else if (m[auxD].hora == myRTC.hours) {
+        if (m[auxD].minuto < myRTC.minutes) {
+          acendeLED(m[auxD].diaS, m[auxD].hora);
+        } else if (m[auxD].minuto >= myRTC.minutes) {
+          auxD -= 1;
+          if (auxD < 0) {
+            auxD = 6;
+          }
+          acendeLED(n[auxD].diaS, n[auxD].hora);
+
+        }
+      } else if (m[auxD].hora > myRTC.hours) {
+        auxD -= 1;
+        if (auxD < 0) {
+          auxD = 6;
+        }
+        acendeLED(n[auxD].diaS, n[auxD].hora);
+      }
+    }
+  }
+```
+### Condicionais para mostrar próximo remédio a ser tomado
+```C
+ //le o estado do botao 2
+  bState2 = digitalRead(button2);
+
+//se o botao 2 for pressionado acendo o LED do proximo remedio a ser tomado
+  if (bState2 == HIGH) {
+    if (myRTC.hours > 12) {
+      if (n[auxD].hora > myRTC.hours) {
+        acendeLED(n[auxD].diaS, n[auxD].hora);
+      } else if (n[auxD].hora == myRTC.hours) {
+        if (n[auxD].minuto > myRTC.minutes) {
+          acendeLED(n[auxD].diaS, n[auxD].hora);
+        } else if (n[auxD].minuto <= myRTC.minutes) {
+          auxD += 1;
+          if (auxD > 6) {
+            auxD = 0;
+          }
+          acendeLED(m[auxD].diaS, m[auxD].hora);
+        }
+      } else if (n[auxD].hora < myRTC.hours) {
+        auxD += 1;
+        if (auxD > 6) {
+          auxD = 0;
+        }
+        acendeLED(m[auxD].diaS, m[auxD].hora);
+      }
+    } else {
+      if (m[auxD].hora > myRTC.hours) {
+        acendeLED(m[auxD].diaS, m[auxD].hora);
+      } else if (m[auxD].hora == myRTC.hours) {
+        if (m[auxD].minuto > myRTC.minutes) {
+          acendeLED(m[auxD].diaS, m[auxD].hora);
+        } else if (m[auxD].minuto <= myRTC.minutes) {
+          acendeLED(n[auxD].diaS, n[auxD].hora);
+        }
+      } else if (m[auxD].hora < myRTC.hours) {
+        acendeLED(n[auxD].diaS, n[auxD].hora);
+      }
+    }
+  }
+```
 
 ```C
 void imprime_dia_da_semana(int dia)
