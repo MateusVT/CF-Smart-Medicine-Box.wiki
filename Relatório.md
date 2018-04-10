@@ -96,46 +96,6 @@ Jumper é um pequeno condutor utilizado para conectar dois pontos de um circuito
 
 ## Código
 ```C
-#include <virtuabotixRTC.h>
-
-// Determina os pinos ligados ao modulo
-// myRTC(clock, data, rst)
-virtuabotixRTC myRTC(6, 7, 8);
-
-//LEDs de manha
-int ledM1 = 14; //seg
-int ledM2 = 15; //ter
-int ledM3 = 16; //qua
-int ledM4 = 17; //qui
-int ledM5 = 18; //sex
-int ledM6 = 19; //sab
-int ledM7 = 20; //dom
-
-//LEDs de noite
-int ledN1 = 13; //seg
-int ledN2 = 12; //ter
-int ledN3 = 11; //qua
-int ledN4 = 10;  //qui
-int ledN5 = 9;  //sex
-int ledN6 = 5;  //sab
-int ledN7 = 4; //dom
-
-//buzzer
-int buzzer = 3;
-
-//botoes
-int button1 = 36;
-int button2 = 2;
-
-//flags auxiliares
-int flagA = 0;
-int auxD = 0;
-
-//variaveis para armazenar o estado dos botoes
-int bState1 = 0;
-int bState2 = 0;
-```
-```C
 struct alarme
 {
   int diaS;
