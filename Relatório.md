@@ -157,6 +157,6 @@ void acendeLED(int dia, int hora) {
 
 ## Protótipo #1
 
-<img src="https://imgur.com/kRgb1lg"  width="500" height="350">
+<img src="https://imgur.com/kRgb1lg.jpg"  width="900" height="350">
 
 ## Implementações Futuras
