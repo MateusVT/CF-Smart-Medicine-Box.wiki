@@ -486,6 +486,7 @@ Em anexo a seguir são apresentadas imagens reais da primeira versão desse proj
 
 - LED's RGB para novos tipos de aviso ou informações;
 - Caixa maior e com mais compartimentos;
+- Fonte de alimentação de energia interna por meio de bateria para tornar o projeto independente;
 - Aplicação mobile para cadastro e gerenciamento das medicações e horários;
 - Módulo bluetooth para sincronizar a aplicação com o arduíno;
 - LCD apresentando informações referentes ao agendamento da medicação;
