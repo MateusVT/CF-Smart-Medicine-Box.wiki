@@ -476,14 +476,18 @@ Em anexo a seguir são apresentadas imagens reais da primeira versão desse proj
 
 ## Dificuldades
 
-Organização da disposição dos fios e componentes na protoboard;
-Problemas com o arduíno mega;
+- Organização da disposição dos fios e componentes na protoboard;
+- Utilização da biblioteca (ArduinoRTClibary) para o uso do RTC;
+- Recepção de dados por meio do terminal realiza a leitura em binário;
+- Problemas com o arduíno mega;
 
 
 ## Implementações Futuras
 
-- LED's RGB para novos tipos de aviso ou informação;
+- LED's RGB para novos tipos de aviso ou informações;
 - Caixa maior e com mais compartimentos;
-- Aplicação mobile para cadastro das medicações e horários;
+- Aplicação mobile para cadastro e gerenciamento das medicações e horários;
+- Módulo bluetooth para sincronizar a aplicação com o arduíno;
+- LCD apresentando informações referentes ao agendamento da medicação;
 
 
